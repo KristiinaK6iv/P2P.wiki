@@ -1,5 +1,5 @@
 **1. Etapp**
 
 Tehtud tööd:
-* Prototüüp
+* Prototüüp - link
 * Koodihoidla ülesseadmine
