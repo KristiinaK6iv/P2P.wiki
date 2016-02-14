@@ -1,4 +1,4 @@
-Meie meeskonna eesmärgiks on luua vahenduskeskkond teenuste vahendamiseks -** P2P Teenused** ehk Person-to-Person Teenused.
+Meie meeskonna eesmärgiks on luua vahenduskeskkond teenuste vahendamiseks -**P2P Teenused** ehk Person-to-Person Teenused.
 Meeskonnas on kolm liiget: 
 * Kristiina Kõiv
 * Hele-Andra Kuulmets
