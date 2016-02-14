@@ -10,4 +10,4 @@ Kasutajal on võimalik näha enda lisatud kuulutusi.
 * Järgnevale lehele ilmuvad kasutajate esitatud korduma kippuvad küsimused ja nende vastused
 [[picture/KKK.jpg]]
 * Kontaktileht.
-[[picture/kontakt.jpg]]
+[[picture/kontakt2.jpg]]
