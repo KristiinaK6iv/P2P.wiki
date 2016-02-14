@@ -1,8 +1,8 @@
 **Funktsionaalsused:**  
-* kuulutuste lisamine
-* enda kuulutuste vaatamine
-* kõigi kuulutuste vaatamine
-* sisselogimise funktsioon (Facebook)
-* sisselogimise funktsioon (ID-kaart)
-* kuulutuste otsimine kategooriate järgi
+* Kuulutuste lisamine
+* Enda kuulutuste vaatamine
+* Kõigi kuulutuste vaatamine
+* Sisselogimise funktsioon (Facebook)
+* Sisselogimise funktsioon (ID-kaart)
+* Kuulutuste otsimine kategooriate järgi
 
