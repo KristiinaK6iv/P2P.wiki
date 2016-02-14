@@ -1,3 +1,4 @@
+[[picture/logo.jpg]]
 **P2P Kuulutused**
 
 **1. etapp**
