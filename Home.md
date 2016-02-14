@@ -1,6 +1,6 @@
 [[picture/logo.jpg]]
-**P2P Kuulutused**
 
+<img src=picture/logo.jpg width="48">
 **1. etapp**
 
 **Tehtud tööd:**
