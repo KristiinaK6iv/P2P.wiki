@@ -1,3 +1,4 @@
+Prototüübi tegemiseks kasutasime programmi WireframeSketcher.  
 * Avalehe vaade.
 [[picture/avaleht.jpg]]
 * Lehekülje külastajal on võimalik otsida endale sobivaid kuulutusi nii kategooriate kui ka otsingu märksõnade abil. Lehekülje allosas kuvatakse kuulutused.
