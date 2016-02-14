@@ -2,8 +2,8 @@
 
 **Tehtud tööd:**
 
-Prototüüp - [vaata siit](https://github.com/KristiinaK6iv/P2P/wiki/Protot%C3%BC%C3%BCp)
-Koodihoidla ülesseadmine
+* Prototüüp - [vaata siit](https://github.com/KristiinaK6iv/P2P/wiki/Protot%C3%BC%C3%BCp)
+* Koodihoidla ülesseadmine
 
 # 2. etapp
 # 3. etapp
