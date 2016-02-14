@@ -1,4 +1,4 @@
-**P2P Kuulutused*
+**P2P Kuulutused**
 
 **1. etapp**
 
