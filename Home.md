@@ -1,4 +1,4 @@
-[[picture/logo.jpg]]
+[[picture/logo.jpg|width=700px]]
 
 **1. etapp**
 
