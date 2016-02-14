@@ -1,1 +1,1 @@
-Avaleht
+[[picture/avaleht.jpg]]
