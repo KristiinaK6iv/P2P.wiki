@@ -1,4 +1,4 @@
-**Funktsionaalsused: **
+**Funktsionaalsused:**  
 * kuulutuste lisamine
 * enda kuulutuste vaatamine
 * kõigi kuulutuste vaatamine
