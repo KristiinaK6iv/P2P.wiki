@@ -1,6 +1,5 @@
 [[picture/logo.jpg]]
 
-<img src=picture/logo.jpg width="48">
 **1. etapp**
 
 **Tehtud tööd:**
