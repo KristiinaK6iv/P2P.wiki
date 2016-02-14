@@ -1,3 +1,4 @@
+* Avalehe vaade.
 [[picture/avaleht.jpg]]
 [[picture/kuulutused.jpg]]
 [[picture/minu_kuulutused_out.jpg]]
