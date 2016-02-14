@@ -7,5 +7,7 @@
 * Sisseloginud kasutajale avaneb järgnev vaade. Kuulutuse lisamiseks tuleb kasutajal täita järgnev ankeet. 
 Kasutajal on võimalik näha enda lisatud kuulutusi.
 [[picture/minu_kuulutused_in.jpg]]
+* Järgnevale lehele ilmuvad kasutajate esitatud korduma kippuvad küsimused ja nende vastused
 [[picture/KKK.jpg]]
+* Kontaktileht.
 [[picture/kontakt.jpg]]
