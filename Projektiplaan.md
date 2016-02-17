@@ -10,8 +10,8 @@
 * Codeigniter
 
 #Rollid
-* Mari-Liis:...*
-* Kristiina:...*
-* Hele-Andra:...*
+* Mari-Liis:...
+* Kristiina:...
+* Hele-Andra:...
 
 #Ajakava
