@@ -4,10 +4,13 @@
 
 **Tehtud tööd:**
 
-* Prototüüp - [vaata siit](https://github.com/KristiinaK6iv/P2P/wiki/Protot%C3%BC%C3%BCp)
-* Koodihoidla ülesseadmine
+* 2.10 Prototüüp - [vaata siit](https://github.com/KristiinaK6iv/P2P/wiki/Protot%C3%BC%C3%BCp)
+* 1.10 Koodihoidla ülesseadmine
 
-**2. etapp**  
+**2. etapp** 
+* 3.6 Projektiplaan
+* HTML kehtivus (1p)
+* CSS kehtivus (1p)
 **3. etapp**  
 **4. etapp**  
 **5. etapp**  
