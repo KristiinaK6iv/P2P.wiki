@@ -11,6 +11,10 @@
 * 3.6 Projektiplaan
 * HTML kehtivus (1p)
 * CSS kehtivus (1p)
+* Kujundus, sisu ja loogika on eraldatud (2p)
+* Vastavus WCAG 2.0 standardile (2p)
+* Veebilehitsejate tugi (1p)
+* Aknasuuruste tugi (1p)
 **3. etapp**  
 **4. etapp**  
 **5. etapp**  
