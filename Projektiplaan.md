@@ -7,7 +7,7 @@
 * Ajax
 * MySQL
 * Bootstrap
-* Codeigniter
+* Raamistik: Codeigniter
 
 #Rollid
 * Mari-Liis:...
