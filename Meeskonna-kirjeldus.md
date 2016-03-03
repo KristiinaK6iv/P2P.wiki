@@ -4,4 +4,4 @@ Meeskonnas on kolm liiget:
 * Hele-Andra Kuulmets
 * Mari-Liis Kaldvee  
 
-Töökohustused jagunevad vastavalt soovile. Kui kellelgi tekib enda ülesande täitmisel raskusi, siis ülejäänud tiimiliikmed aitavad järjele. 
+
