@@ -1,4 +1,4 @@
-## Kasutavad tehnoloogiad
+## Kasutatavad tehnoloogiad
 
 * Javascript  
 * HTML
