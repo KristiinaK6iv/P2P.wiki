@@ -29,7 +29,7 @@ Kokku 163,6/3 = **54,5p**
    * Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp) **1p**
    * Prototüüp (tähtajaline, 1. etapp) **3p**
 
-* II Etapp (Kokku **36p**)
+* II Etapp (Kokku **34,8p**)
    * (X)HTML kehtivus **2p**
    * CSS kehtivus **2p**
    * Kujundus, sisu ja loogika on eraldatud **2p**
@@ -44,9 +44,8 @@ Kokku 163,6/3 = **54,5p**
    * Andmebaasi andmete esitamine (sh. JOIN lause) **1+0,4p**
    * Agregeeritud andmete esitamine **1+0,4p**
    * Autentimine (Facebook) **3+1,2p**
-   * mitmekeelne kasutajaliides **3+1,2p**
 
-* III Etapp (Kokku **34,6p**)
+* III Etapp (Kokku **38,2p**)
    * (X)HTML kehtivus **2p**
    * CSS kehtivus **2p**
    * Kujundus, sisu ja loogika on eraldatud **2p**
@@ -61,6 +60,7 @@ Kokku 163,6/3 = **54,5p**
    * AJAX kasutamine **3+0,6p**
    * interaktiivne ehk rakendusesisene abiinfo **1+0,2p**
    * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) **3+0,6p**
+   * mitmekeelne kasutajaliides **3+0,6p**
 
 * IV Etapp (Kokku **32p**)
    * (X)HTML kehtivus **2p**
