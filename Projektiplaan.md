@@ -26,7 +26,7 @@ _Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega meesk
    * Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp) **1p**
    * Prototüüp (tähtajaline, 1. etapp) **3p**
 
-* II Etapp (**36p**)
+* II Etapp (Kokku **36p**)
    * (X)HTML kehtivus **2p**
    * CSS kehtivus **2p**
    * Kujundus, sisu ja loogika on eraldatud **2p**
@@ -43,7 +43,7 @@ _Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega meesk
    * Autentimine (Facebook) **3+1,2p**
    * mitmekeelne kasutajaliides **3+1,2p**
 
-* III Etapp 
+* III Etapp (Kokku **34,6p**)
    * (X)HTML kehtivus **2p**
    * CSS kehtivus **2p**
    * Kujundus, sisu ja loogika on eraldatud **2p**
@@ -58,3 +58,49 @@ _Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega meesk
    * AJAX kasutamine **3+0,6p**
    * interaktiivne ehk rakendusesisene abiinfo **1+0,2p**
    * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) **3+0,6p**
+
+* IV Etapp (Kokku **32p**)
+   * (X)HTML kehtivus **2p**
+   * CSS kehtivus **2p**
+   * Kujundus, sisu ja loogika on eraldatud **2p**
+   * Vastavus WCAG 2.0 standardile **2p**
+   * Veebilehitsejate tugi **1p**
+   * Aknasuuruste tugi **1p**
+   * Heade praktikate järgimine **3p**
+   * AJAX viited (bookmarks) **1p**
+   * CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili **1p**
+   * Andmete surumine (st. data push) **3p**
+   * Pangalingi kasutamine **3p**
+   * Veebilehel sisu esitamine kaardil **3p**
+   * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) **3p**
+   * Funktsionaalsus (**5p**)
+
+* V Etapp (Kokku **13p**)
+   * (X)HTML kehtivus **2p**
+   * CSS kehtivus **2p**
+   * Kujundus, sisu ja loogika on eraldatud **2p**
+   * Vastavus WCAG 2.0 standardile **2p**
+   * Veebilehitsejate tugi **1p**
+   * Aknasuuruste tugi **1p**
+   * Heade praktikate järgimine **3p**
+
+* VI Etapp (**31p**)
+   * (X)HTML kehtivus **2p**
+   * CSS kehtivus **2p**
+   * Kujundus, sisu ja loogika on eraldatud **2p**
+   * Vastavus WCAG 2.0 standardile **2p**
+   * Veebilehitsejate tugi **1p**
+   * Aknasuuruste tugi **1p**
+   * Heade praktikate järgimine **3p**
+   * Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp) **6p**
+   * Automaattestid (tähtajaline, 6. etapp) **6p**
+   * Jõudlustestid (tähtajaline, 6. etapp) **6p**
+
+* VII Etapp (Kokku **13p**)
+   * (X)HTML kehtivus **2p**
+   * CSS kehtivus **2p**
+   * Kujundus, sisu ja loogika on eraldatud **2p**
+   * Vastavus WCAG 2.0 standardile **2p**
+   * Veebilehitsejate tugi **1p**
+   * Aknasuuruste tugi **1p**
+   * Heade praktikate järgimine **3p**
