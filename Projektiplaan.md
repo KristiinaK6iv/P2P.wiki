@@ -22,7 +22,7 @@ _Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega meesk
 ### Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi. 
 
 ### Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti.
-
+NB! Punktid ei klapi praegu, pühapäeva õhtul arvutan uuesti üle.
 Kokku 163,6/3 = **54,5p**
 
 * I Etapp (Kokku **4p**)
