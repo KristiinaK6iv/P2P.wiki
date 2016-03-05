@@ -42,3 +42,19 @@ _Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega meesk
    * Agregeeritud andmete esitamine **1+0,4p**
    * Autentimine (Facebook) **3+1,2p**
    * mitmekeelne kasutajaliides **3+1,2p**
+
+* III Etapp 
+   * (X)HTML kehtivus **2p**
+   * CSS kehtivus **2p**
+   * Kujundus, sisu ja loogika on eraldatud **2p**
+   * Vastavus WCAG 2.0 standardile **2p**
+   * Veebilehitsejate tugi **1p**
+   * Aknasuuruste tugi **1p**
+   * Heade praktikate järgimine **3p**
+   * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele **1+0,2p**
+   * Autentimine (ID-kaart) **6+1,2p**
+   * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) **1+0,2p**
+   * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust **3+0,6p**
+   * AJAX kasutamine **3+0,6p**
+   * interaktiivne ehk rakendusesisene abiinfo **1+0,2p**
+   * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) **3+0,6p**
