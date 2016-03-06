@@ -1,23 +1,28 @@
 [[picture/logo.jpg|width=300px]]
 
-**1. etapp**
+* I Etapp (Kokku **4p**)
+   * Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp) **1p**
+   * Prototüüp (tähtajaline, 1. etapp) **3p**
 
-**Tehtud tööd:**
+* II Etapp (Kokku **34,8p**)
+   * (X)HTML kehtivus **2p**
+   * CSS kehtivus **2p**
+   * Kujundus, sisu ja loogika on eraldatud **2p**
+   * Vastavus WCAG 2.0 standardile **2p**
+   * Veebilehitsejate tugi **1p**
+   * Aknasuuruste tugi **1p**
+   * Heade praktikate järgimine **3p**
+   * Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp) **6p**
+   * Projektiplaan (tähtajaline, 2. etapp) **6p**
+   * Leheosade hilisem laadimine **1+0,4p**
+   * Andmete salvestamine andmebaasi **1+0,4p**
+   * Andmebaasi andmete esitamine (sh. JOIN lause) **1+0,4p**
+   * Agregeeritud andmete esitamine **1+0,4p**
+   * Autentimine (Facebook) **3+1,2p**
 
-* 2.10 Prototüüp - [vaata siit](https://github.com/KristiinaK6iv/P2P/wiki/Protot%C3%BC%C3%BCp)
-* 1.10 Koodihoidla ülesseadmine
-
-**2. etapp** 
-* 3.6 Projektiplaan
-* HTML kehtivus (1p)
-* CSS kehtivus (1p)
-* Kujundus, sisu ja loogika on eraldatud (2p)
-* Vastavus WCAG 2.0 standardile (2p)
-* Veebilehitsejate tugi (1p)
-* Aknasuuruste tugi (1p)
-**3. etapp**  
-**4. etapp**  
-**5. etapp**  
-**6. etapp**  
-**7. etapp**  
+*3. etapp*  
+*4. etapp*  
+*5. etapp*    
+*6. etapp*   
+*7. etapp*    
 
