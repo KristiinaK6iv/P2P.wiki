@@ -15,7 +15,7 @@
    * Aknasuuruste tugi **1p**
    * Heade praktikate järgimine **3p**
    * Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp) **6p**
-   * Projektiplaan (tähtajaline, 2. etapp) **6p**
+   * [Projektiplaan (tähtajaline, 2. etapp)](https://github.com/KristiinaK6iv/P2P/wiki/Projektiplaan) **6p**
    * Leheosade hilisem laadimine **1+0,4p**
    * Andmete salvestamine andmebaasi **1+0,4p**
    * Andmebaasi andmete esitamine (sh. JOIN lause) **1+0,4p**
