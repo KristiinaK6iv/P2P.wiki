@@ -8,6 +8,7 @@
 
 * II Etapp (Kokku **34,8p**)
    * (X)HTML kehtivus **2p**
+       _W3C (X)HTML Validator erroreid ei anna, kuid lehel toob välja warningu, et lehel 'Minu kuulutused'date input ei  pruugi olla kõikides browserites toetatud._
    * CSS kehtivus **2p**
    * Kujundus, sisu ja loogika on eraldatud **2p**
    * Vastavus WCAG 2.0 standardile **2p**
@@ -28,4 +29,3 @@
 * V Etapp
 * VI Etapp
 * VII Etapp
-
