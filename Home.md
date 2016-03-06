@@ -1,5 +1,7 @@
 [[picture/logo.jpg|width=300px]]
 
+### Tehtud tööd: 
+
 * I Etapp (Kokku **4p**)
    * Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp) **1p**
    * Prototüüp (tähtajaline, 1. etapp) **3p**
