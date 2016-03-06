@@ -47,7 +47,7 @@ Kokku 166,4/3 = **55,5p**
    * Andmebaasi andmete esitamine (sh. JOIN lause) **1+0,4p**
    * Agregeeritud andmete esitamine **1+0,4p**
    * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele **1+0,4p**
-   * Autentimine (Facebook) **3+1,2p** (?????????)
+   * Autentimine (Facebook) **3+1,2p**
 
 * III Etapp (Kokku **38,2p**)
    * (X)HTML kehtivus **2p**
