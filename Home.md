@@ -21,6 +21,7 @@
    * Andmebaasi andmete esitamine (sh. JOIN lause) **1+0,4p**
    * Agregeeritud andmete esitamine **1+0,4p**
    * Autentimine (Facebook) **3+1,2p**
+   
 
 * III Etapp
 * IV Etapp
