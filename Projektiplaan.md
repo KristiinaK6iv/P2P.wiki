@@ -25,7 +25,6 @@ Rollid jaotame nii, et kõik meeskonna liikmed saaksid natuke tegeleda kõigega,
 * [Esialgne tööülesannete jaotus](https://github.com/KristiinaK6iv/P2P/issues)
 
 ### Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti.
-NB! Punktid ei klapi praegu, pühapäeva õhtul arvutan uuesti üle.
 
 Kokku 166,4/3 = **55,5p**
 
