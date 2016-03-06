@@ -22,9 +22,9 @@
    * Agregeeritud andmete esitamine **1+0,4p**
    * Autentimine (Facebook) **3+1,2p**
 
-* III Etapp 
-* IV Etapp  
-* V Etapp   
-* VI Etapp  
-* VII Etapp   
+* III Etapp
+* IV Etapp
+* V Etapp
+* VI Etapp
+* VII Etapp
 
