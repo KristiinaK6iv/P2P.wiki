@@ -15,17 +15,32 @@
    * Veebilehitsejate tugi 
    * Aknasuuruste tugi 
    * Heade praktikate järgimine 
-   * [Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)](http://p2pkuulutused.cs.ut.ee/) 
-   * [Projektiplaan (tähtajaline, 2. etapp)](https://github.com/KristiinaK6iv/P2P/wiki/Projektiplaan) 
-   * Leheosade hilisem laadimine 
-   * Andmete salvestamine andmebaasi 
-   * Andmebaasi andmete esitamine (sh. JOIN lause)
-   * Agregeeritud andmete esitamine 
-   * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 
-   * Autentimine (Facebook) 
-   
+   * [3.5 Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)](http://p2pkuulutused.cs.ut.ee/) 
+   * [3.6 Projektiplaan (tähtajaline, 2. etapp)](https://github.com/KristiinaK6iv/P2P/wiki/Projektiplaan) 
+   * 1.5 Leheosade hilisem laadimine 
+   * 1.1 Andmete salvestamine andmebaasi 
+   * 1.2 Andmebaasi andmete esitamine (sh. JOIN lause)
+   * 1.3 Agregeeritud andmete esitamine 
+   * 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 
+   * 2.3 Autentimine (Facebook) 
 
-* III Etapp
+* III Etapp 
+   * (X)HTML kehtivus 
+   * CSS kehtivus 
+   * Kujundus, sisu ja loogika on eraldatud 
+   * Vastavus WCAG 2.0 standardile 
+   * Veebilehitsejate tugi 
+   * Aknasuuruste tugi 
+   * Heade praktikate järgimine 
+   * 3.1 Autentimine (ID-kaart) 
+   * 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
+   * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust 
+   * 1.7 AJAX viited (bookmarks) 
+   * 2.4 AJAX kasutamine 
+   * 1.6 interaktiivne ehk rakendusesisene abiinfo 
+   * 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 
+   * 2.8 mitmekeelne kasutajaliides 
+
 * IV Etapp
 * V Etapp
 * VI Etapp
