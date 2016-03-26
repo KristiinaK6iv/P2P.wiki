@@ -57,11 +57,12 @@ Kokku 166,4/3 = **55,5p**
    * Veebilehitsejate tugi **1p**
    * Aknasuuruste tugi **1p**
    * Heade praktikate järgimine **3p**
-   * 3.1 Autentimine (ID-kaart) **6+1,2p**
    * 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) **1+0,2p**
    * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust **3+0,6p**
    * 1.7 AJAX viited (bookmarks) **1+0,2p**
    * 2.4 AJAX kasutamine **3+0,6p**
+   * 2.2 Pangalingi kasutamine **3p+0,6**
+   * 2.5 Veebilehel sisu esitamine kaardil **3p+0,6**
    * 1.6 interaktiivne ehk rakendusesisene abiinfo **1+0,2p**
    * 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) **3+0,6p**
    * 2.8 mitmekeelne kasutajaliides **3+0,6p**
@@ -76,8 +77,7 @@ Kokku 166,4/3 = **55,5p**
    * Heade praktikate järgimine **3p**
    * 1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili **1p**
    * 2.1 Andmete surumine (st. data push) **3p**
-   * 2.2 Pangalingi kasutamine **3p**
-   * 2.5 Veebilehel sisu esitamine kaardil **3p**
+   * 3.1 Autentimine (ID-kaart) **6+1,2p**
    * 2.7 XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) **3p**
    * Funktsionaalsus **5p**
 
