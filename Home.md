@@ -31,12 +31,13 @@
    * Vastavus WCAG 2.0 standardile 
    * Veebilehitsejate tugi 
    * Aknasuuruste tugi 
-   * Heade praktikate järgimine 
-   * 3.1 Autentimine (ID-kaart) 
+   * Heade praktikate järgimine  
    * 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
    * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust 
    * 1.7 AJAX viited (bookmarks) 
    * 2.4 AJAX kasutamine 
+   * 2.2 Pangalingi kasutamine 
+   * 2.5 Veebilehel sisu esitamine kaardil 
    * 1.6 interaktiivne ehk rakendusesisene abiinfo 
    * 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 
    * 2.8 mitmekeelne kasutajaliides 
