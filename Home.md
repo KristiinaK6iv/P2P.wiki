@@ -46,6 +46,7 @@
    * 1.6 interaktiivne ehk rakendusesisene abiinfo 
          * Kasutaja peab sisse logima ja siis leheküljel "Minu kuulutused" on interaktiivne abiinfo(halli värvi küsimärgid)
    * 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 
+         * Kuulutusi saavad lisada ainult sisseloginud kasutajad leheküljel "Minu kuulutused".
    * 2.8 mitmekeelne kasutajaliides 
 
 * IV Etapp
