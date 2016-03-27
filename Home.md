@@ -8,7 +8,6 @@
 
 * II Etapp 
    * (X)HTML kehtivus 
-       1. _W3C (X)HTML Validator erroreid ei anna, kuid toob välja hoiatuse, et lehel 'Minu kuulutused' date input type ei pruugi olla kõikides browserites toetatud._
    * CSS kehtivus 
    * Kujundus, sisu ja loogika on eraldatud 
    * Vastavus WCAG 2.0 standardile 
@@ -26,6 +25,7 @@
 
 * III Etapp 
    * (X)HTML kehtivus 
+ 1. _W3C (X)HTML Validator erroreid ei anna, kuid toob välja hoiatuse, et lehel 'Minu kuulutused' date input type ei pruugi olla kõikides browserites toetatud._
    * CSS kehtivus 
    * Kujundus, sisu ja loogika on eraldatud 
    * Vastavus WCAG 2.0 standardile 
