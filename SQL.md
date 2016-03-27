@@ -7,12 +7,12 @@ SELECT location , count(location)as count
 from kuulutus group by location
 
 
-CREATE PROCEDURE `add_person`(IN `full_name` VARCHAR(150), IN `phone_nr` INT(11), IN `e_mail` VARCHAR(150)) 
-INSERT INTO `person`(`full_name`, `phone_nr`, `e_mail`) VALUES (full_name,phone_nr,e_mail)
+CREATE PROCEDURE add_person(IN full_name VARCHAR(150), IN phone_nr INT(11), IN e_mail VARCHAR(150)) 
+INSERT INTO person(full_name, phone_nr, e_mail) VALUES (full_name,phone_nr,e_mail)
 
 
-CREATE PROCEDURE `add_ad`(IN `category` VARCHAR(150), IN `description` VARCHAR(1000), IN `begin` DATE, IN `end` DATE, IN `location` VARCHAR(150)) 
-INSERT INTO `kuulutus`(`category`, `description`, `begin`, `end`, `location`) VALUES (category,description,begin,end,location)
+CREATE PROCEDURE add_ad(IN category VARCHAR(150), IN description VARCHAR(1000), IN begin DATE, IN end DATE, IN location VARCHAR(150)) 
+INSERT INTO kuulutus(category, description, begin, end, location) VALUES (category,description,begin,end,location)
 
 
 
