@@ -1,12 +1,6 @@
 ### Protseduurid ja vaated
 
 
-CREATE VIEW v_city(location, count)
-AS
-SELECT location , count(location)as count 
-from kuulutus group by location
-
-
 CREATE PROCEDURE add_person(IN full_name VARCHAR(150), IN phone_nr INT(11), IN e_mail VARCHAR(150)) 
 INSERT INTO person(full_name, phone_nr, e_mail) VALUES (full_name,phone_nr,e_mail)
 
