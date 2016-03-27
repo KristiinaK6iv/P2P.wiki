@@ -34,7 +34,7 @@
    * 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
    * 1.7 AJAX viited (bookmarks) 
    * 2.4 AJAX kasutamine 
-         * * Ajaxit kasutatakse projektis avalehel, kus selle abil uuendatakse kategooriatabelit.
+         * Ajaxit kasutatakse projektis avalehel, kus selle abil uuendatakse kategooriatabelit.
    * 2.2 Pangalingi kasutamine 
    * 2.5 Veebilehel sisu esitamine kaardil 
    * 1.6 interaktiivne ehk rakendusesisene abiinfo 
