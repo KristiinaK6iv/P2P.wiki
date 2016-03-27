@@ -40,8 +40,11 @@
    * 2.4 AJAX kasutamine 
          * Ajaxit kasutatakse projektis avalehel, kus selle abil uuendatakse kategooriatabelit.
    * 2.2 Pangalingi kasutamine 
+         * Pangalingiga maksmist saab sooritada lehel "Reklaam" Kuid enne seda on vaja arvutis installida pangalink.net server ja teha Ipizza Testpank makselahendus ja teha koodis vastavalt uutele andmetele muudatused. Kuna pangalink.net server jookseb meie arvutis kohaliku serverina ning meie tunnustega, siis näitame rakenduse toimimist praktikumis.
    * 2.5 Veebilehel sisu esitamine kaardil 
+         * Google Mapsi kasutamine lehel "Minu kuulutused" allosas. Kasutajal on võimalik punastele tag'idele vajutades näha kui palju kuulutusi erinevates piirkondades on. Ilmub pop-up aken.
    * 1.6 interaktiivne ehk rakendusesisene abiinfo 
+         * Kasutaja peab sisse logima ja siis leheküljel "Minu kuulutused" on interaktiivne abiinfo(halli värvi küsimärgid)
    * 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 
    * 2.8 mitmekeelne kasutajaliides 
 
