@@ -102,3 +102,9 @@ SELECT  person.full_name,
 		INNER JOIN kuulutus ON
 		person.person_id=kuulutus.person_id
         WHERE kuulutus.category='Õpetamine'
+
+CREATE VIEW v_city(location, count)
+AS
+SELECT location , count(location)as count 
+from kuulutus group by location
+
