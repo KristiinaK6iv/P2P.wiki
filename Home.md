@@ -34,6 +34,7 @@
    * Veebilehitsejate tugi 
    * Aknasuuruste tugi 
    * Heade praktikate järgimine  
+         * Andmebaasiga suhtlus toimub protseduuride ja vaadete abil [Link SQL käskudele)]() 
    * 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
    * 1.7 AJAX viited (bookmarks) 
    * 2.4 AJAX kasutamine 
