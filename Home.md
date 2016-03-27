@@ -33,7 +33,6 @@
    * Aknasuuruste tugi 
    * Heade praktikate järgimine  
    * 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
-   * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust 
    * 1.7 AJAX viited (bookmarks) 
    * 2.4 AJAX kasutamine 
    * 2.2 Pangalingi kasutamine 
@@ -43,6 +42,7 @@
    * 2.8 mitmekeelne kasutajaliides 
 
 * IV Etapp
+* 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust 
 * V Etapp
 * VI Etapp
 * VII Etapp
