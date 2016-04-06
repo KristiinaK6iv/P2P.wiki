@@ -50,7 +50,19 @@
    * 2.8 mitmekeelne kasutajaliides 
 
 * IV Etapp
-* 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust 
+   * (X)HTML kehtivus 
+   * CSS kehtivus 
+   * Kujundus, sisu ja loogika on eraldatud 
+   * Vastavus WCAG 2.0 standardile 
+   * Veebilehitsejate tugi 
+   * Aknasuuruste tugi 
+   * Heade praktikate järgimine 
+   * 1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili
+   * 2.1 Andmete surumine (st. data push) 
+   * 3.1 Autentimine (ID-kaart) 
+   * 2.7 XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) 
+   * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust  
+   * Funktsionaalsus 
 * V Etapp
 * VI Etapp
 * VII Etapp
