@@ -63,6 +63,7 @@
    * 2.7 XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) 
    * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust  
    * Funktsionaalsus 
+
 * V Etapp
 * VI Etapp
 * VII Etapp
