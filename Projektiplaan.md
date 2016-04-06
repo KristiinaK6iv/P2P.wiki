@@ -49,7 +49,7 @@ Kokku 166,4/3 = **55,5p**
    * 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele **1+0,4p**
    * 2.3 Autentimine (Facebook) **3+1,2p**
 
-* III Etapp (Kokku **38,2p**)
+* III Etapp (Kokku **34,6p**)
    * (X)HTML kehtivus **2p**
    * CSS kehtivus **2p**
    * Kujundus, sisu ja loogika on eraldatud **2p**
@@ -58,7 +58,6 @@ Kokku 166,4/3 = **55,5p**
    * Aknasuuruste tugi **1p**
    * Heade praktikate järgimine **3p**
    * 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) **1+0,2p**
-   * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust **3+0,6p**
    * 1.7 AJAX viited (bookmarks) **1+0,2p**
    * 2.4 AJAX kasutamine **3+0,6p**
    * 2.2 Pangalingi kasutamine **3p+0,6**
