@@ -61,6 +61,7 @@
    * 2.1 Andmete surumine (st. data push) 
          * Data push abil uuendatakse lehekülje alaosas olevat kõigi kuulutuste arvu.
    * 2.7 XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) 
+         * See on realiseeritud lehel "Kontakt". Failis fail.xml on välja toodud "k" tag'idega aadressi osad ja siis üks ilma "k"-tag'ita aadressi osa.
    * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust  
 
 
