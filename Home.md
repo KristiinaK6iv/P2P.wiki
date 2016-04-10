@@ -63,7 +63,7 @@
    * 2.7 XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) 
          * See on realiseeritud lehel "Kontakt" aadressi osas. Failis fail.xml on välja toodud "k" tag'idega aadressi osad ja siis üks ilma "k"-tag'ita aadressi osa.
    * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust  
-
+         * Pärast KKK lehe külastamist kui võrguühendus välja lülitada, siis lehe värskendamisel on võimalik võrguühenduseta veebirakenduse KKK lehe sisu lugeda.
 
 * V Etapp
 * VI Etapp
