@@ -54,6 +54,7 @@
    * CSS kehtivus 
    * Kujundus, sisu ja loogika on eraldatud 
    * Vastavus WCAG 2.0 standardile 
+          * Lisasime kõikidele lehtedele juurde title'd.
    * Veebilehitsejate tugi 
    * Aknasuuruste tugi 
    * Heade praktikate järgimine 
