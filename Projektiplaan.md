@@ -66,11 +66,11 @@ Kokku 166,4/3 = **55,5p**
    * 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) **3+0,6p**
    * 2.8 mitmekeelne kasutajaliides **3+0,6p**
 
-* IV Etapp (Kokku **23p**)
+* IV Etapp (Kokku **22p**)
    * (X)HTML kehtivus **2p**
    * CSS kehtivus **2p**
    * Kujundus, sisu ja loogika on eraldatud **2p**
-   * Vastavus WCAG 2.0 standardile **2p**
+   * Vastavus WCAG 2.0 standardile **1p**
    * Veebilehitsejate tugi **1p**
    * Aknasuuruste tugi **1p**
    * Heade praktikate järgimine **3p**
@@ -80,20 +80,20 @@ Kokku 166,4/3 = **55,5p**
    * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust  **3p**
   
 
-* V Etapp (Kokku **13p**)
+* V Etapp (Kokku **12p**)
    * (X)HTML kehtivus **2p**
    * CSS kehtivus **2p**
    * Kujundus, sisu ja loogika on eraldatud **2p**
-   * Vastavus WCAG 2.0 standardile **2p**
+   * Vastavus WCAG 2.0 standardile **1p**
    * Veebilehitsejate tugi **1p**
    * Aknasuuruste tugi **1p**
    * Heade praktikate järgimine **3p**
 
-* VI Etapp (**31p**)
+* VI Etapp (**30p**)
    * (X)HTML kehtivus **2p**
    * CSS kehtivus **2p**
    * Kujundus, sisu ja loogika on eraldatud **2p**
-   * Vastavus WCAG 2.0 standardile **2p**
+   * Vastavus WCAG 2.0 standardile **1p**
    * Veebilehitsejate tugi **1p**
    * Aknasuuruste tugi **1p**
    * Heade praktikate järgimine **3p**
@@ -101,11 +101,11 @@ Kokku 166,4/3 = **55,5p**
    * 3.3 Automaattestid (tähtajaline, 6. etapp) **6p**
    * 3.4 Jõudlustestid (tähtajaline, 6. etapp) **6p**
 
-* VII Etapp (Kokku **18p**)
+* VII Etapp (Kokku **17p**)
    * (X)HTML kehtivus **2p**
    * CSS kehtivus **2p**
    * Kujundus, sisu ja loogika on eraldatud **2p**
-   * Vastavus WCAG 2.0 standardile **2p**
+   * Vastavus WCAG 2.0 standardile **1p**
    * Veebilehitsejate tugi **1p**
    * Aknasuuruste tugi **1p**
    * Heade praktikate järgimine **3p**
