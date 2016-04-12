@@ -102,7 +102,7 @@ Kokku 166,4/3 = **55,5p**
    * 3.3 Automaattestid (tähtajaline, 6. etapp) **6p**
    * 3.4 Jõudlustestid (tähtajaline, 6. etapp) **6p**
 
-* VII Etapp (Kokku **13p**)
+* VII Etapp (Kokku **18p**)
    * (X)HTML kehtivus **2p**
    * CSS kehtivus **2p**
    * Kujundus, sisu ja loogika on eraldatud **2p**
