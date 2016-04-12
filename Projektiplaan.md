@@ -66,7 +66,7 @@ Kokku 166,4/3 = **55,5p**
    * 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) **3+0,6p**
    * 2.8 mitmekeelne kasutajaliides **3+0,6p**
 
-* IV Etapp (Kokku **29p**)
+* IV Etapp (Kokku **23p**)
    * (X)HTML kehtivus **2p**
    * CSS kehtivus **2p**
    * Kujundus, sisu ja loogika on eraldatud **2p**
@@ -76,7 +76,6 @@ Kokku 166,4/3 = **55,5p**
    * Heade praktikate järgimine **3p**
    * 1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili **1p**
    * 2.1 Andmete surumine (st. data push) **3p**
-   * 3.1 Autentimine (ID-kaart) **6p**
    * 2.7 XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) **3p**
    * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust  **3p**
   
