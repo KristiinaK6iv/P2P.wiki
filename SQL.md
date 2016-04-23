@@ -1,5 +1,9 @@
 ### Protseduurid ja vaated
 
+CREATE PROCEDURE get_personal_ads(IN fname VARCHAR(150), IN email VARCHAR(150)) 
+SELECT person.full_name, person.phone_nr, person.e_mail, kuulutus.category, kuulutus.description, kuulutus.begin,
+kuulutus.end, kuulutus.location from person INNER JOIN kuulutus ON person.person_id=kuulutus.person_id 
+where email=e_mail and fname=full_name 
 
 CREATE PROCEDURE add_person(IN full_name VARCHAR(150), IN phone_nr INT(11), IN e_mail VARCHAR(150)) 
 INSERT INTO person(full_name, phone_nr, e_mail) VALUES (full_name,phone_nr,e_mail)
