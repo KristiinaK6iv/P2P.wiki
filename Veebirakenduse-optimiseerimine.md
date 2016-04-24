@@ -1,2 +1,2 @@
 **Enne optimiseerimist**
-![](http://postimg.org/image/ukdrc01p3/)
+![pic1](http://postimg.org/image/ukdrc01p3/)
