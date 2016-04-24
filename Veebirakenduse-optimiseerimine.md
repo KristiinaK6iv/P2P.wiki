@@ -27,7 +27,7 @@ tehtud htaccessis
 Osaliselt tehtud htaccessis. 
 
 *minify Javascript
-osaliselt tehtud. Kuna arendus pole täiesti lõppenud, siis oleks mõttekas säilitada js skriptide loetavus
+osaliselt tehtud. Kuna arendus pole täiesti lõppenud, siis oleks mõttekas säilitada ka skriptide loetavus
 
 *Optimize images
 Osaliselt tehtud. Kõige suurema mahuga piltide jaoks
