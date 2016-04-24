@@ -17,14 +17,14 @@
 4. png failide kompressimine
 5. js asünkroonseks, et kiirust parandada
 
--eliminate render-blocking javascript and CSS in above-the-fold content
+* eliminate render-blocking javascript and CSS in above-the-fold content
 osaliselt tehtud. Tegin Javascripti asünkroonseks, kuid CSS-i jätsin nagu on, sest css failide sisu pidi olema eraldi css failis
-- enable compression
+* enable compression
 tehtud htaccessis 
--Leverage browser caching
+*Leverage browser caching
 Osaliselt tehtud htaccessis. 
--minify Javascript
+*minify Javascript
 osaliselt tehtud. Kuna arendus pole täiesti lõppenud, siis oleks mõttekas säilitada js skriptide loetavus
--Optimize images
+*Optimize images
 Osaliselt tehtud. Kõige suurema mahuga piltide jaoks
  
