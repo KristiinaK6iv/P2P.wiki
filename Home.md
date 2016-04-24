@@ -74,5 +74,6 @@
    * Veebilehitsejate tugi **1p**
    * Aknasuuruste tugi **1p**
    * Heade praktikate järgimine **3p**
+   * Lisasime ka funktsionaalsuse - kasutajal on võimalik näha enda lisatud kuulutusi lehel 'Minu kuulutused'.
 * VI Etapp
 * VII Etapp
