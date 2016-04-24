@@ -67,14 +67,15 @@
          * Pärast KKK lehe külastamist kui võrguühendus välja lülitada, siis lehe värskendamisel on võimalik võrguühenduseta veebirakenduse KKK lehe sisu lugeda.
 
 * V Etapp
-   * (X)HTML kehtivus **2p**
-   * CSS kehtivus **2p**
-   * Kujundus, sisu ja loogika on eraldatud **2p**
-   * Vastavus WCAG 2.0 standardile **1p**
-   * Veebilehitsejate tugi **1p**
-   * Aknasuuruste tugi **1p**
-   * Heade praktikate järgimine **3p**
+   * (X)HTML kehtivus
+   * CSS kehtivus
+   * Kujundus, sisu ja loogika on eraldatud 
+   * Vastavus WCAG 2.0 standardile
+   * Veebilehitsejate tugi 
+   * Aknasuuruste tugi 
+   * Heade praktikate järgimine 
    * Lisasime juurde ka ühe funktsionaalsuse - kasutajal on võimalik näha enda lisatud kuulutusi lehel 'Minu kuulutused'.
+   * [Optimiseerimine](https://github.com/KristiinaK6iv/P2P/wiki/Veebirakenduse-optimiseerimine)
 
 * VI Etapp
 * VII Etapp
