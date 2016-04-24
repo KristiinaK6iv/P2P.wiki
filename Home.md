@@ -67,5 +67,12 @@
          * Pärast KKK lehe külastamist kui võrguühendus välja lülitada, siis lehe värskendamisel on võimalik võrguühenduseta veebirakenduse KKK lehe sisu lugeda.
 
 * V Etapp
+   * (X)HTML kehtivus **2p**
+   * CSS kehtivus **2p**
+   * Kujundus, sisu ja loogika on eraldatud **2p**
+   * Vastavus WCAG 2.0 standardile **1p**
+   * Veebilehitsejate tugi **1p**
+   * Aknasuuruste tugi **1p**
+   * Heade praktikate järgimine **3p**
 * VI Etapp
 * VII Etapp
