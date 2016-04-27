@@ -75,7 +75,7 @@
    * Aknasuuruste tugi 
    * Heade praktikate järgimine 
    * Lisasime juurde ka ühe funktsionaalsuse - kasutajal on võimalik näha enda lisatud kuulutusi lehel 'Minu kuulutused'.
-   * [Optimiseerimine](https://github.com/KristiinaK6iv/P2P/wiki/Veebirakenduse-optimiseerimine)
+   * 3.2 [Optimiseerimine](https://github.com/KristiinaK6iv/P2P/wiki/Veebirakenduse-optimiseerimine)
 
 * VI Etapp
 * VII Etapp
