@@ -1,7 +1,7 @@
 **Summary Report**
 
-[[picture/summary5.jpg]]
+[[picture/summary5.PNG]]
 
 **Response Time**
 
-[[picture/graph5.jpg]]
+[[picture/graph5.PNG]]
