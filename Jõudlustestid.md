@@ -1,8 +1,8 @@
 ### Apache JMeter
 **Summary Report**
 
-[[picture/summary5.PNG]]
+[[picture/summary6.PNG]]
 
 **Response Time**
 
-[[picture/graph5.PNG]]
+[[picture/graph6.PNG]]
