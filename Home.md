@@ -85,7 +85,7 @@
    * Veebilehitsejate tugi 
    * Aknasuuruste tugi 
    * Heade praktikate järgimine 
-   * [3.3 Automaattestid (tähtajaline, 6. etapp](https://github.com/KristiinaK6iv/P2P/wiki/Automaattestid)  
+   * [3.3 Automaattestid (tähtajaline, 6. etapp)](https://github.com/KristiinaK6iv/P2P/wiki/Automaattestid)  
    * [3.4 Jõudlustestid (tähtajaline, 6. etapp)](https://github.com/KristiinaK6iv/P2P/wiki/J%C3%B5udlustestid)
 
 * VII Etapp
