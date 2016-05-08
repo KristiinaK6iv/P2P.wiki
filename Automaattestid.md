@@ -16,8 +16,8 @@ Testid on lisatud Dropbox'i kausta, kust tuleb alla laadida kaust 'Veebirakendus
 Et teste käivitada, tuleb avada kõigepealt Selenium IDE. Sealt : File->Open->main (asub kaustas Veebirakendused)  
 Avanevad 10 testi.   
 Teste tuleb jooksutada üksteise järel.  
-NB! Seleenium IDE's peab olema Base URL (avalehel kohe) http://p2pkuulutused.cs.ut.ee/  
-NB2! Kiirus tuleb panna Fast'i pealt **Slow peale**.  
+**NB!** Seleenium IDE's peab olema Base URL (avalehel kohe) http://p2pkuulutused.cs.ut.ee/  
+**NB2!** Kiirus tuleb panna Fast'i pealt **Slow peale**.  
 
 Kausta on lisatud ka pilt testide läbimisest. (raport.jpeg)
   
