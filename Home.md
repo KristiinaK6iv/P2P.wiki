@@ -78,13 +78,14 @@
    * 3.2 [Optimiseerimine](https://github.com/KristiinaK6iv/P2P/wiki/Veebirakenduse-optimiseerimine)
 
 * VI Etapp
-   * (X)HTML kehtivus **2p**
-   * CSS kehtivus **2p**
-   * Kujundus, sisu ja loogika on eraldatud **2p**
-   * Vastavus WCAG 2.0 standardile **1p**
-   * Veebilehitsejate tugi **1p**
-   * Aknasuuruste tugi **1p**
-   * Heade praktikate järgimine **3p**
-   * 3.3 Automaattestid (tähtajaline, 6. etapp) **6p**
-   * 3.4 Jõudlustestid (tähtajaline, 6. etapp) **6p**
+   * (X)HTML kehtivus 
+   * CSS kehtivus 
+   * Kujundus, sisu ja loogika on eraldatud 
+   * Vastavus WCAG 2.0 standardile 
+   * Veebilehitsejate tugi 
+   * Aknasuuruste tugi 
+   * Heade praktikate järgimine 
+   * [3.3 Automaattestid (tähtajaline, 6. etapp]()  
+   * [3.4 Jõudlustestid (tähtajaline, 6. etapp)]()
+
 * VII Etapp
