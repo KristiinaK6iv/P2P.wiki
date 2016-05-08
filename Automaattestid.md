@@ -14,9 +14,9 @@ Kasutasime FireFox Selenium IDE 2.9.1.
 
 Testid on lisatud Dropbox'i kausta, kust tuleb alla laadida kaust 'Veebirakendused'.
 Et teste käivitada, tuleb avada kõigepealt Selenium IDE. Sealt : File->Open->main (asub kaustas Veebirakendused)
-Avanevad 10 testi.
-NB! Seleenium IDE's peab olema Base URL (avalehel kohe) http://p2pkuulutused.cs.ut.ee/
-NB2! Kiirus tuleb panna Fast'i pealt Slow peale.
+Avanevad 10 testi.  
+NB! Seleenium IDE's peab olema Base URL (avalehel kohe) http://p2pkuulutused.cs.ut.ee/  
+NB2! Kiirus tuleb panna Fast'i pealt Slow peale.  
 
 Kausta on lisatud ka pilt, kus testide läbimisest. (raport.jpeg)
 
