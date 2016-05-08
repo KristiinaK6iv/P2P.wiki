@@ -19,6 +19,6 @@ Teste tuleb jooksutada üksteise järel.
 NB! Seleenium IDE's peab olema Base URL (avalehel kohe) http://p2pkuulutused.cs.ut.ee/  
 NB2! Kiirus tuleb panna Fast'i pealt **Slow peale**.  
 
-Kausta on lisatud ka pilt, kus testide läbimisest. (raport.jpeg)
+Kausta on lisatud ka pilt testide läbimisest. (raport.jpeg)
   
 Testid on leitavad siit - [link](https://www.dropbox.com/s/9o4u1q5f19oy7mb/Veebirakendused.zip?dl=0)   
