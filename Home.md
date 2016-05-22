@@ -89,3 +89,11 @@
    * [3.4 Jõudlustestid (tähtajaline, 6. etapp)](https://github.com/KristiinaK6iv/P2P/wiki/J%C3%B5udlustestid)
 
 * VII Etapp
+   * (X)HTML kehtivus 
+   * CSS kehtivus 
+   * Kujundus, sisu ja loogika on eraldatud 
+   * Vastavus WCAG 2.0 standardile 
+   * Veebilehitsejate tugi 
+   * Aknasuuruste tugi 
+   * Heade praktikate järgimine 
+   * Funktsionaalsus
